@@ -1,4 +1,6 @@
+# 1. one time for each project to start git
 git init
+# 2. everytime to add something to git
 git add .
 git commit -m "first commit"
 git branch -M main
